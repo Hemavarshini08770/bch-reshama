@@ -1,0 +1,2083 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Strengths-Based Coaching & Leadership Development | BCH Coaching™</title>
+    <meta
+      name="description"
+      content="Explore strengths-based coaching, team development, and international transition support with BCH Coaching™. Build clarity, resilience, and meaningful growth."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2317120b'/%3E%3Cpath d='M12.6 56.6A38 38 0 1 1 43.4 87.4' fill='none' stroke='%23d9a937' stroke-width='6' stroke-linecap='round'/%3E%3Ctext x='50' y='64' font-family='Georgia,serif' font-size='40' font-weight='700' fill='%23d9a937' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --gold-dark: #8a6420;
+        --gold-light: #e8c76a;
+        --gold-mid: #b8862f;
+        --gold-pale: #f0d680;
+        --gold: linear-gradient(120deg, #8a6420, #e8c76a 38%, #b8862f 65%, #f0d680);
+        --cream: #fdfaf3;
+        --sand: #f4ecdb;
+        --ink: #17120b;
+        --ink-soft: #2a2113;
+        --muted: #6b6150;
+        --line: #b8862f33;
+        --font-serif: "Cormorant Garamond", Georgia, serif;
+        --font-sans: "Jost", system-ui, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font: 400 17px/1.75 var(--font-sans);
+        background: var(--cream);
+        color: var(--ink);
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+      }
+      main {
+        flex: 1;
+        outline: 0;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .w {
+        width: min(1180px, 90%);
+        margin: auto;
+      }
+      :focus-visible {
+        outline: 3px solid var(--gold-mid);
+        outline-offset: 3px;
+        border-radius: 4px;
+      }
+      .skip {
+        position: absolute;
+        left: -999px;
+        top: 8px;
+        background: var(--ink);
+        color: #fff;
+        padding: 10px 16px;
+        z-index: 300;
+        border-radius: 6px;
+      }
+      .skip:focus {
+        left: 8px;
+      }
+      .bn {
+        background: var(--ink);
+        color: #d9cfb8;
+        text-align: center;
+        font-size: 12px;
+        padding: 8px 16px;
+        letter-spacing: 0.03em;
+      }
+      /* logo */
+      .lg {
+        display: block;
+        overflow: visible;
+      }
+      .lg .ring {
+        stroke-dasharray: 1 1;
+        stroke-dashoffset: 0;
+      }
+      .lg.anim .ring {
+        stroke-dashoffset: 1;
+        animation: dr 2.2s cubic-bezier(0.65, 0, 0.25, 1) 0.2s forwards;
+      }
+      .lg.anim .r2 {
+        animation-delay: 0.5s;
+      }
+      .lg.anim .r3 {
+        animation-delay: 0.8s;
+      }
+      .lg.anim .lt text,
+      .lg.anim .lw {
+        opacity: 0;
+        animation: fi 0.9s ease forwards;
+      }
+      .lg.anim .lt text:nth-child(1) {
+        animation-delay: 1.1s;
+      }
+      .lg.anim .lt text:nth-child(2) {
+        animation-delay: 1.4s;
+      }
+      .lg.anim .lt text:nth-child(3) {
+        animation-delay: 1.7s;
+      }
+      .lg.anim .lw {
+        animation-delay: 2.1s;
+      }
+      @keyframes dr {
+        to {
+          stroke-dashoffset: 0;
+        }
+      }
+      @keyframes fi {
+        from {
+          opacity: 0;
+          transform: translateY(8px);
+        }
+        to {
+          opacity: 1;
+          transform: none;
+        }
+      }
+      #splash {
+        position: fixed;
+        inset: 0;
+        z-index: 200;
+        background: #fff;
+        display: grid;
+        place-items: center;
+        text-align: center;
+        cursor: pointer;
+        transition:
+          opacity 0.9s ease,
+          visibility 0.9s;
+      }
+      #splash.out {
+        opacity: 0;
+        visibility: hidden;
+      }
+      #splash .lg,
+      #splash img {
+        width: min(330px, 70vw);
+        margin: auto;
+      }
+      .sp-t {
+        font: italic 500 24px var(--font-serif);
+        color: var(--gold-dark);
+        margin-top: 14px;
+        opacity: 0;
+        animation: fi 1s ease 2.6s forwards;
+      }
+      .sp-b {
+        margin-top: 22px;
+        border: 1.5px solid var(--gold-mid);
+        background: none;
+        color: var(--gold-dark);
+        font: 500 13px var(--font-sans);
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        padding: 12px 28px;
+        border-radius: 99px;
+        cursor: pointer;
+        opacity: 0;
+        animation: fi 1s ease 3s forwards;
+        transition:
+          background 0.3s,
+          color 0.3s;
+      }
+      .sp-b:hover {
+        background: var(--ink);
+        color: #fff;
+        border-color: var(--ink);
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: #fdfaf3ee;
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--line);
+      }
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        min-height: 82px;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-right: auto;
+      }
+      .logo .lg {
+        width: 64px;
+        height: 64px;
+      }
+      .logo b {
+        font: 600 27px var(--font-serif);
+        color: var(--gold-dark);
+        letter-spacing: 0.02em;
+      }
+      .logo sup {
+        font-size: 9px;
+        color: var(--gold-mid);
+        margin-left: 1px;
+      }
+      .nl {
+        display: flex;
+        gap: 20px;
+        font-size: 12.5px;
+        font-weight: 500;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        align-items: center;
+      }
+      .nl a:not(.btn) {
+        position: relative;
+        padding: 4px 0;
+        color: #3d3220;
+      }
+      .nl a:not(.btn):after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -3px;
+        height: 1.5px;
+        width: 100%;
+        background: var(--gold);
+        transform: scaleX(0);
+        transform-origin: center;
+        transition: transform 0.35s;
+      }
+      .nl a:hover:after,
+      .nl a[aria-current]:after {
+        transform: scaleX(1);
+      }
+      .mb {
+        display: none;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 15px 30px;
+        border-radius: 99px;
+        font: 500 13px var(--font-sans);
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        border: 1.5px solid var(--gold-mid);
+        cursor: pointer;
+        transition:
+          transform 0.3s,
+          box-shadow 0.3s,
+          background 0.3s,
+          color 0.3s;
+        background: none;
+        color: var(--gold-dark);
+      }
+      .btn:hover {
+        transform: translateY(-3px);
+      }
+      .pri {
+        background: var(--gold);
+        background-size: 160% 100%;
+        color: #1a1205;
+        border-color: transparent;
+        font-weight: 600;
+      }
+      .pri:hover {
+        box-shadow: 0 14px 30px #b8862f66;
+        background-position: 100% 0;
+      }
+      .ghost:hover {
+        background: var(--ink);
+        color: #fff;
+        border-color: var(--ink);
+      }
+      .sm {
+        padding: 11px 20px;
+        font-size: 11.5px;
+      }
+      .dk .ghost,
+      .cta .ghost {
+        color: #fff;
+        border-color: #ffffff66;
+      }
+      .dk .ghost:hover,
+      .cta .ghost:hover {
+        background: #fff;
+        color: var(--ink);
+      }
+      .ey {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        font: 500 12.5px var(--font-sans);
+        letter-spacing: 0.24em;
+        text-transform: uppercase;
+        color: var(--gold-dark);
+        margin-bottom: 20px;
+      }
+      .ey:before {
+        content: "";
+        width: 42px;
+        height: 1.5px;
+        background: var(--gold);
+      }
+      .dk .ey,
+      .cta .ey,
+      .hero .ey {
+        color: var(--gold-light);
+      }
+      h1,
+      h2,
+      h3 {
+        font-family: var(--font-serif);
+        font-weight: 500;
+        letter-spacing: -0.01em;
+        line-height: 1.1;
+      }
+      h1 {
+        font-size: clamp(42px, 5.6vw, 80px);
+      }
+      h2 {
+        font-size: clamp(36px, 4.6vw, 62px);
+      }
+      h1 em,
+      h2 em {
+        font-style: italic;
+        font-weight: 500;
+        background: var(--gold);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        padding-right: 0.05em;
+      }
+      .lead {
+        font-size: 19px;
+        color: var(--muted);
+        max-width: 54ch;
+        margin: 24px 0 34px;
+      }
+      .hero .lead,
+      .dk .lead {
+        color: #d6cbb2;
+      }
+      .row {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+      .sec {
+        padding: 100px 0;
+      }
+      /* hero */
+      .hero {
+        position: relative;
+        background: radial-gradient(circle at 80% 20%, #3a2a0e, transparent 55%), var(--ink);
+        color: #fff;
+        overflow: hidden;
+      }
+      .hero .bgr {
+        position: absolute;
+        right: -8%;
+        top: 50%;
+        width: min(780px, 80vw);
+        transform: translateY(-50%);
+        opacity: 0.18;
+        pointer-events: none;
+      }
+      .hg {
+        position: relative;
+        display: grid;
+        grid-template-columns: 1.15fr 0.85fr;
+        gap: 60px;
+        align-items: center;
+        padding: 80px 0 100px;
+      }
+      .ph {
+        position: relative;
+        border-radius: 999px 999px 26px 26px;
+        background: linear-gradient(165deg, #f0d680, #b8862f 45%, #2a1d09);
+        min-height: 300px;
+        box-shadow: 0 40px 80px #00000055;
+        overflow: hidden;
+      }
+      .ph:before {
+        content: "";
+        position: absolute;
+        inset: -14px 14px 14px -14px;
+        border: 1.5px solid var(--gold-mid);
+        border-radius: inherit;
+        z-index: -1;
+      }
+      .ph.tall {
+        aspect-ratio: 4/5.2;
+      }
+      .ph.sq {
+        aspect-ratio: 1/1;
+        border-radius: 26px 130px 26px 130px;
+      }
+      .ph.wd {
+        aspect-ratio: 16/10;
+        border-radius: 26px;
+      }
+      .ph > img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: inherit;
+        display: block;
+      }
+      .ph:after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, #17120b05 40%, #17120b88 100%);
+        pointer-events: none;
+      }
+      .ph svg {
+        display: none;
+      }
+      .ph small {
+        position: absolute;
+        z-index: 2;
+        left: 50%;
+        bottom: 18px;
+        transform: translateX(-50%);
+        white-space: nowrap;
+        background: #fdfaf3ee;
+        color: #3d3220;
+        font-size: 12px;
+        letter-spacing: 0.04em;
+        padding: 6px 16px;
+        border-radius: 99px;
+      }
+      .mq {
+        background: var(--gold);
+        color: #1a1205;
+        overflow: hidden;
+        white-space: nowrap;
+        border-block: 1px solid #00000022;
+      }
+      .mq div {
+        display: inline-block;
+        padding: 15px 0;
+        animation: mq 34s linear infinite;
+        font: italic 600 24px var(--font-serif);
+      }
+      .mq span {
+        margin: 0 26px;
+      }
+      .mq i {
+        font-style: normal;
+        opacity: 0.55;
+      }
+      @keyframes mq {
+        to {
+          transform: translateX(-50%);
+        }
+      }
+      /* paths */
+      .path {
+        display: grid;
+        grid-template-columns: 100px 1.1fr 1.3fr 56px;
+        gap: 30px;
+        align-items: center;
+        padding: 38px 20px;
+        border-top: 1px solid var(--line);
+        transition:
+          background 0.35s,
+          padding 0.35s;
+      }
+      .path:last-child {
+        border-bottom: 1px solid var(--line);
+      }
+      .path:hover {
+        background: var(--sand);
+        padding-left: 34px;
+      }
+      .path .n {
+        font: italic 600 58px var(--font-serif);
+        background: var(--gold);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        line-height: 1;
+      }
+      .path h3 {
+        font-size: clamp(30px, 3.4vw, 44px);
+      }
+      .path small {
+        display: block;
+        font: 500 11.5px var(--font-sans);
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--gold-dark);
+        margin-bottom: 6px;
+      }
+      .path p {
+        color: var(--muted);
+      }
+      .path .ar {
+        width: 52px;
+        height: 52px;
+        border: 1.5px solid var(--gold-mid);
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        color: var(--gold-dark);
+        font-size: 20px;
+        transition:
+          background 0.3s,
+          color 0.3s,
+          transform 0.3s;
+      }
+      .path:hover .ar {
+        background: var(--ink);
+        color: var(--gold-light);
+        transform: rotate(-45deg);
+        border-color: var(--ink);
+      }
+      /* frameworks */
+      .sand {
+        background: var(--sand);
+      }
+      .fc {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+        margin-top: 46px;
+      }
+      .fc a {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 80px;
+        padding: 38px;
+        border-radius: 200px 200px 26px 26px;
+        min-height: 440px;
+        transition:
+          transform 0.4s,
+          box-shadow 0.4s;
+        text-align: center;
+        align-items: center;
+        padding-top: 60px;
+      }
+      .fc a:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 30px 60px #17120b33;
+      }
+      .fc svg {
+        width: 84px;
+        height: 84px;
+      }
+      .fc h3 {
+        font-size: 36px;
+        margin: 18px 0 10px;
+      }
+      .fc p {
+        max-width: 28ch;
+        font-size: 15.5px;
+        margin: auto;
+      }
+      .fc b {
+        font: 500 12px var(--font-sans);
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+      .f1c {
+        background: var(--ink);
+        color: #fff;
+      }
+      .f1c p {
+        color: #d6cbb2;
+      }
+      .f1c b {
+        color: var(--gold-light);
+      }
+      .f2c {
+        background: var(--gold);
+        color: #1a1205;
+      }
+      .f3c {
+        background: #fff;
+        border: 1.5px solid var(--gold-mid);
+        color: var(--ink);
+      }
+      .f3c p {
+        color: var(--muted);
+      }
+      .f3c b {
+        color: var(--gold-dark);
+      }
+      /* steps */
+      .steps {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0;
+        margin-top: 50px;
+        position: relative;
+      }
+      .steps:before {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 38px;
+        height: 1.5px;
+        background: var(--gold);
+        opacity: 0.6;
+      }
+      .st {
+        position: relative;
+        padding: 0 34px 0 0;
+      }
+      .st em {
+        display: grid;
+        place-items: center;
+        width: 76px;
+        height: 76px;
+        border-radius: 50%;
+        background: var(--cream);
+        border: 1.5px solid var(--gold-mid);
+        font: italic 600 34px var(--font-serif);
+        color: var(--gold-dark);
+        position: relative;
+      }
+      .st h3 {
+        font-size: 30px;
+        margin: 24px 0 8px;
+      }
+      .st p {
+        color: var(--muted);
+        max-width: 30ch;
+      }
+      .ab {
+        display: grid;
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 80px;
+        align-items: center;
+      }
+      .ab p {
+        color: var(--muted);
+        margin: 20px 0 30px;
+        max-width: 54ch;
+      }
+      .tg {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+        margin-top: 44px;
+      }
+      .tq {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-top: 3px solid var(--gold-mid);
+        border-radius: 6px 6px 22px 22px;
+        padding: 32px;
+      }
+      .tq:before {
+        content: "“";
+        font: 110px/0.6 var(--font-serif);
+        color: var(--gold-mid);
+        display: block;
+        height: 44px;
+      }
+      .tq p {
+        font: italic 500 23px/1.35 var(--font-serif);
+        color: #3d3220;
+      }
+      .tq small {
+        display: block;
+        margin-top: 20px;
+        color: var(--muted);
+        font-size: 13.5px;
+      }
+      .tag {
+        display: inline-block;
+        background: #f3e3b8;
+        color: #6b4c10;
+        font-size: 10.5px;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        padding: 3px 11px;
+        border-radius: 99px;
+        margin-bottom: 12px;
+      }
+      .cta {
+        position: relative;
+        overflow: hidden;
+        background: radial-gradient(circle at 50% 0, #3a2a0e, transparent 60%), var(--ink);
+        color: #fff;
+        padding: 110px 0;
+        text-align: center;
+      }
+      .cta .bgr {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        width: min(620px, 90vw);
+        transform: translate(-50%, -50%);
+        opacity: 0.12;
+        pointer-events: none;
+      }
+      .cta .w {
+        position: relative;
+      }
+      .cta .ey {
+        justify-content: center;
+      }
+      .cta .ey:after {
+        content: "";
+        width: 42px;
+        height: 1.5px;
+        background: var(--gold);
+      }
+      .cta h2 {
+        max-width: 18ch;
+        margin: 0 auto 18px;
+      }
+      .cta p {
+        color: #d6cbb2;
+      }
+      .cta p:not(.ey) {
+        margin-bottom: 34px;
+      }
+      .cta .row {
+        justify-content: center;
+      }
+      .ih {
+        padding: 80px 0 20px;
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 70px;
+        align-items: center;
+      }
+      .ih h1 {
+        font-size: clamp(42px, 5.6vw, 78px);
+      }
+      .rw {
+        display: grid;
+        grid-template-columns: 90px 260px 1fr;
+        gap: 30px;
+        padding: 36px 0;
+        border-top: 1px solid var(--line);
+        counter-increment: r;
+        align-items: start;
+      }
+      .rw:last-child {
+        border-bottom: 1px solid var(--line);
+      }
+      .rw:before {
+        content: "0" counter(r);
+        font: italic 600 42px/1 var(--font-serif);
+        color: var(--gold-mid);
+      }
+      .rw h3 {
+        font-size: 32px;
+      }
+      .rw p,
+      .rw > div {
+        color: var(--muted);
+        max-width: 60ch;
+      }
+      .rws {
+        counter-reset: r;
+      }
+      .dash {
+        border: 1.5px dashed #b8862f88;
+        border-radius: 14px;
+        padding: 20px 24px;
+        background: #f4ecdb99;
+        color: #5a4e38;
+        font-size: 15px;
+      }
+      .cd {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+        margin-top: 30px;
+      }
+      .cd article {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 6px 6px 24px 24px;
+        overflow: hidden;
+        transition:
+          transform 0.35s,
+          box-shadow 0.35s;
+      }
+      .cd article:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 24px 44px #17120b22;
+      }
+      .cd .im {
+        position: relative;
+      }
+      .cd .im:after {
+        content: "";
+        display: block;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(0deg, #17120b33, transparent);
+      }
+      .cd .im {
+        height: 190px;
+        background: var(--gold) center/cover no-repeat;
+      }
+      .cd article:nth-child(1) .im {
+        background-image: url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85");
+      }
+      .cd article:nth-child(2) .im {
+        background-image: url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85");
+      }
+      .cd article:nth-child(3) .im {
+        background-image: url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=85");
+      }
+      .cd div.b {
+        padding: 24px;
+      }
+      .cd h3 {
+        font-size: 27px;
+        margin: 8px 0;
+      }
+      .cd p {
+        color: var(--muted);
+        font-size: 15px;
+      }
+      .tb {
+        display: inline-flex;
+        background: var(--sand);
+        padding: 5px;
+        border-radius: 99px;
+        margin-bottom: 26px;
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+      .tb button {
+        border: 0;
+        background: none;
+        padding: 12px 24px;
+        border-radius: 99px;
+        font: 500 13px var(--font-sans);
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #4a3d25;
+        cursor: pointer;
+      }
+      .tb button[aria-selected="true"] {
+        background: var(--ink);
+        color: var(--gold-light);
+      }
+      .cal {
+        width: 100%;
+        height: 700px;
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        background: #fff;
+      }
+      .calph {
+        border: 1.5px dashed #b8862f88;
+        border-radius: 22px;
+        padding: 60px 30px;
+        text-align: center;
+        background: #f4ecdb99;
+        min-height: 340px;
+        display: grid;
+        align-content: center;
+        gap: 10px;
+      }
+      .calph h3 {
+        font-size: 34px;
+      }
+      .calph p {
+        max-width: 56ch;
+        margin: auto;
+        color: var(--muted);
+      }
+      code {
+        background: #eadfc2;
+        padding: 2px 7px;
+        border-radius: 6px;
+        font-size: 0.9em;
+      }
+      .fm {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-top: 3px solid var(--gold-mid);
+        border-radius: 8px 8px 26px 26px;
+        padding: 36px;
+        max-width: 840px;
+        box-shadow: 0 24px 50px #17120b14;
+      }
+      .fm .f1 {
+        grid-column: 1/-1;
+      }
+      label,
+      legend {
+        display: block;
+        font-weight: 500;
+        font-size: 13px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        margin-bottom: 6px;
+        color: #3d3220;
+      }
+      input,
+      select,
+      textarea {
+        width: 100%;
+        padding: 13px 15px;
+        font: inherit;
+        border: 1.5px solid #b8862f55;
+        border-radius: 10px;
+        background: var(--cream);
+        color: var(--ink);
+      }
+      textarea {
+        min-height: 110px;
+        resize: vertical;
+      }
+      input:focus,
+      select:focus,
+      textarea:focus {
+        outline: 0;
+        border-color: var(--gold-mid);
+        box-shadow: 0 0 0 3px #e8c76a66;
+      }
+      .er {
+        border-color: #a3341f !important;
+      }
+      .em {
+        color: #a3341f;
+        font-size: 13.5px;
+        margin-top: 5px;
+      }
+      .ck {
+        display: flex;
+        gap: 12px;
+        align-items: flex-start;
+        font-weight: 400;
+        text-transform: none;
+        letter-spacing: 0;
+        font-size: 15px;
+      }
+      .ck input {
+        width: 20px;
+        height: 20px;
+        margin-top: 3px;
+        flex: none;
+      }
+      .hp {
+        position: absolute;
+        left: -9999px;
+      }
+      .ok {
+        background: var(--sand);
+        border-radius: 24px;
+        padding: 40px;
+        max-width: 840px;
+      }
+      .ok h3 {
+        font-size: 36px;
+        margin-bottom: 8px;
+      }
+      .note {
+        font-size: 14px;
+        color: var(--muted);
+        margin-top: 12px;
+      }
+      .note a {
+        text-decoration: underline;
+        color: var(--gold-dark);
+      }
+      footer {
+        background: var(--ink);
+        color: #cfc4aa;
+        position: relative;
+      }
+      footer:before {
+        content: "";
+        display: block;
+        height: 5px;
+        background: var(--gold);
+      }
+      footer .top {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 24px;
+        flex-wrap: wrap;
+        padding: 48px 0;
+        border-bottom: 1px solid #ffffff1f;
+      }
+      footer .top p {
+        font: italic 500 clamp(28px, 3.4vw, 40px) var(--font-serif);
+        color: #fff;
+      }
+      .fg {
+        display: grid;
+        grid-template-columns: 1.4fr 1fr 1fr 1fr;
+        gap: 40px;
+        padding: 56px 0 10px;
+      }
+      footer .logo b {
+        color: var(--gold-light);
+      }
+      footer .logo {
+        margin-bottom: 16px;
+      }
+      footer .logo .lg {
+        width: 64px;
+        height: 64px;
+      }
+      footer h4 {
+        font: 500 12px var(--font-sans);
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--gold-light);
+        margin-bottom: 16px;
+      }
+      footer li {
+        list-style: none;
+        margin-bottom: 10px;
+        font-size: 15px;
+      }
+      footer ul {
+        padding: 0;
+      }
+      footer a:hover {
+        color: #fff;
+        text-decoration: underline;
+      }
+      .fb {
+        margin-top: 46px;
+        padding: 22px 0 28px;
+        border-top: 1px solid #ffffff1f;
+        font-size: 13px;
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+        color: #a39879;
+      }
+      .rv {
+        opacity: 0;
+        transform: translateY(26px);
+        transition:
+          opacity 0.9s,
+          transform 0.9s;
+      }
+      .rv.in {
+        opacity: 1;
+        transform: none;
+      }
+      @media (max-width: 1200px) {
+        nav {
+          gap: 12px;
+          min-height: auto;
+          padding-top: 12px !important;
+          padding-bottom: 12px !important;
+          align-items: flex-start;
+          flex-direction: column;
+        }
+        .logo {
+          margin-right: 0;
+        }
+        .nl {
+          display: flex;
+          width: 100%;
+          overflow-x: auto;
+          white-space: nowrap;
+          gap: 18px;
+          padding: 8px 0 10px;
+          scrollbar-width: thin;
+          flex-wrap: nowrap;
+        }
+        .nl a {
+          flex: 0 0 auto;
+        }
+        .nl .btn {
+          padding: 9px 15px;
+        }
+        .nl::-webkit-scrollbar {
+          height: 4px;
+        }
+        .nl::-webkit-scrollbar-thumb {
+          background: var(--gold-mid);
+          border-radius: 99px;
+        }
+      }
+      @media (max-width: 900px) {
+        .hg,
+        .ab,
+        .ih,
+        .tg,
+        .cd,
+        .fg,
+        .fc,
+        .steps {
+          grid-template-columns: 1fr;
+        }
+        .path {
+          grid-template-columns: 60px 1fr;
+          gap: 12px 18px;
+        }
+        .path p {
+          grid-column: 1/-1;
+        }
+        .path .ar {
+          display: none;
+        }
+        .path .n {
+          font-size: 44px;
+        }
+        .rw {
+          grid-template-columns: 50px 1fr;
+          gap: 6px 16px;
+        }
+        .rw > div {
+          grid-column: 2;
+        }
+        .fm {
+          grid-template-columns: 1fr;
+          padding: 24px;
+        }
+        .hg {
+          padding: 50px 0 70px;
+        }
+        .ph.tall {
+          aspect-ratio: 4/4;
+        }
+        .sec {
+          padding: 70px 0;
+        }
+        .cal {
+          height: 620px;
+        }
+        .steps:before {
+          display: none;
+        }
+        .st {
+          padding: 0 0 30px;
+        }
+        .fc a {
+          min-height: 360px;
+          gap: 40px;
+        }
+        .ph:before {
+          inset: -8px 8px 8px -8px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          animation: none !important;
+          transition: none !important;
+          scroll-behavior: auto !important;
+        }
+        .rv {
+          opacity: 1;
+          transform: none;
+        }
+        .lg.anim .ring {
+          stroke-dashoffset: 0;
+        }
+        .lg.anim .lt text,
+        .lg.anim .lw,
+        .sp-t,
+        .sp-b {
+          opacity: 1;
+        }
+      }
+      .dd {
+        position: relative;
+      }
+      .dd .sub {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: -18px;
+        padding: 16px 20px;
+        background: var(--cream);
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        flex-direction: column;
+        gap: 12px;
+        min-width: 250px;
+        box-shadow: 0 20px 40px #17120b22;
+      }
+      .dd:hover .sub,
+      .dd:focus-within .sub {
+        display: flex;
+      }
+      .nl{gap:15px;font-size:12.5px;letter-spacing:.03em}
+      /* header gets a little more room than the page body so all links fit on one line */
+      header nav.w{width:min(1340px,96%)}
+      .nl a {
+        white-space: nowrap;
+      }
+      .wg {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 22px;
+        margin-top: 40px;
+      }
+      .wg div {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-top: 3px solid var(--gold-mid);
+        border-radius: 6px 6px 22px 22px;
+        padding: 28px;
+      }
+      .wg h3 {
+        font-size: 27px;
+        margin-bottom: 10px;
+        line-height: 1.1;
+      }
+      .wg p {
+        color: var(--muted);
+        font-size: 15px;
+      }
+      .fq details {
+        border-top: 1px solid var(--line);
+        padding: 18px 0;
+      }
+      .fq details:last-child {
+        border-bottom: 1px solid var(--line);
+      }
+      .fq summary {
+        cursor: pointer;
+        font: 500 27px/1.2 var(--font-serif);
+      }
+      .fq p {
+        color: var(--muted);
+        margin-top: 10px;
+        max-width: 70ch;
+      }
+      @media (max-width: 1200px) {
+        .dd {
+          display: contents;
+        }
+        .dd .sub {
+          display: contents;
+        }
+      }
+      @media (max-width: 900px) {
+        .wg {
+          grid-template-columns: 1fr;
+        }
+      }
+      .list {
+        padding-left: 1.2em;
+        margin: 0;
+      }
+      .list li {
+        margin-bottom: 8px;
+        padding-left: 4px;
+      }
+      .list li::marker {
+        color: var(--gold-mid);
+      }
+    @media (max-width: 900px) {
+        /* the big decorative ring sat on top of the hero text and buttons on small screens */
+        .hero .bgr { display: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <defs>
+        <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#8a6420" />
+          <stop offset=".38" stop-color="#e8c76a" />
+          <stop offset=".65" stop-color="#b8862f" />
+          <stop offset="1" stop-color="#f0d680" />
+        </linearGradient>
+      </defs>
+    </svg>
+    <a class="skip" href="#app">Skip to content</a>
+
+    <header>
+      <nav class="w" aria-label="Main">
+        <a class="logo" href="#home" aria-label="BCH Coaching home" id="hl"></a>
+
+        <div class="nl" id="nl" aria-label="Main navigation">
+          <a href="#home">Home</a><a href="#about">About BCH</a><a href="#arc">The ARC of Thriving™</a
+          ><span class="dd"
+            ><a href="#services">Our Services</a
+            ><span class="sub"
+              ><a href="#services">Strengths-Based Coaching</a><a href="#team">StrengthSync™</a
+              ><a href="#abroad">Thriving Abroad™</a></span
+            ></span
+          ><a href="#partner">Institutional Partnerships</a><a href="#resources">Resources &amp; Insights</a
+          ><a href="#contact">Contact</a><a class="btn pri sm" href="#book">Book a Session</a>
+        </div>
+      </nav>
+    </header>
+    <main id="app" tabindex="-1"></main>
+    <footer>
+      <div class="w">
+        <div class="top">
+          <p>Clarity in Your Strengths. Confidence in Your Path.</p>
+          <a class="btn pri" href="#book">Book a Session</a>
+        </div>
+        <div class="fg">
+          <div>
+            <a class="logo" href="#home" aria-label="BCH Coaching home" id="fl"></a>
+            <p style="max-width: 38ch; font-size: 15px">
+              Strengths-based coaching and developmental experiences for individuals, teams, and institutions
+              navigating change and pursuing meaningful growth.
+            </p>
+            <p style="max-width: 38ch; font-size: 13px; margin-top: 12px; color: #a39879">
+              BCH Coaching™ operates under BCH Advisory LLP.
+            </p>
+          </div>
+          <div>
+            <h4>Explore</h4>
+            <ul>
+              <li><a href="#about">About BCH</a></li>
+              <li><a href="#arc">The ARC of Thriving™</a></li>
+              <li><a href="#services">Strengths-Based Coaching</a></li>
+              <li><a href="#team">StrengthSync™</a></li>
+              <li><a href="#abroad">Thriving Abroad™</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>More</h4>
+            <ul>
+              <li><a href="#partner">Institutional Partnerships</a></li>
+              <li><a href="#resources">Resources &amp; Insights</a></li>
+              <li><a href="#book">Book a Session</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Legal</h4>
+            <ul>
+              <li><a href="#privacy">Privacy Policy</a></li>
+              <li><a href="#terms">Terms of Use</a></li>
+              <li>Accessibility</li>
+            </ul>
+          </div>
+        </div>
+        <div class="fb">
+          <span>© 2026 BCH Coaching™. All rights reserved.</span
+          ><span><a href="#home">Back to top ↑</a></span>
+        </div>
+      </div>
+    </footer>
+    <script>
+      /* ===== CONFIGURATION =====
+   calendly: paste Brian's real Calendly event URLs.
+   logoSrc: optional. Put the original logo file (e.g. 'logo.png') in the same folder and write its name here to use the exact original on the opening screen. */
+      const CONFIG = { calendly: { discovery: "", partner: "" }, logoSrc: "" };
+      const $ = (s) => document.querySelector(s),
+        app = $("#app");
+      /* ---------- BCH logo ----------
+         The logo is drawn in a 200 x 200 box. The swirl is a ring centred at (100, 100).
+         Angles go clockwise from 3 o'clock, so 135 means bottom-left. */
+      const GAP_CENTRE = 135; // where the opening of the swirl sits (bottom-left)
+
+      // Draws an open circle from one angle round to another, leaving a gap.
+      const arc = (radius, startAngle, endAngle) => {
+        const pointAt = (angle) => {
+          const rad = (angle * Math.PI) / 180;
+          return [100 + radius * Math.cos(rad), 100 + radius * Math.sin(rad)].map((n) => n.toFixed(1));
+        };
+        const [x1, y1] = pointAt(startAngle);
+        const [x2, y2] = pointAt(endAngle);
+        return `M${x1} ${y1}A${radius} ${radius} 0 1 1 ${x2} ${y2}`;
+      };
+
+      // Three thin strokes make the swirl: one thick, two lighter ones around it.
+      const ring = (width) => {
+        const w = width || 8;
+        const gap = (half) => [GAP_CENTRE + half, GAP_CENTRE - half + 360];
+        const [a1, b1] = gap(35);
+        const [a2, b2] = gap(27);
+        const [a3, b3] = gap(32);
+        return (
+          `<path class="ring r1" pathLength="1" d="${arc(78, a1, b1)}" stroke-width="${w}"/>` +
+          `<path class="ring r2" pathLength="1" d="${arc(70, a2, b2)}" stroke-width="${w / 2.6}" opacity=".8"/>` +
+          `<path class="ring r3" pathLength="1" d="${arc(84, a3, b3)}" stroke-width="${w / 4}" opacity=".55"/>`
+        );
+      };
+
+      // B on top, C centred in the middle, H at the bottom.
+      // Keep all three letters at the same natural scale and align their right edges.
+      // The close baseline spacing lets the stacked initials read as one connected monogram.
+      const letters =
+        '<g class="lt" font-family="Cormorant Garamond,Georgia,serif" font-weight="700" font-size="46" fill="url(#gold)" text-anchor="end">' +
+        '<text x="118.9" y="85">B</text>' +
+        '<text x="125.9" y="116">C</text>' +
+        '<text x="118.9" y="147">H</text>' +
+        "</g>";
+
+      const logo = (c, word) =>
+        `<svg class="lg ${c || ""}" viewBox="0 0 200 ${word ? 238 : 200}" role="img" aria-label="BCH Coaching logo"><g fill="none" stroke="url(#gold)" stroke-linecap="round">${ring()}</g>${letters}${word ? '<text class="lw" x="100" y="226" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-weight="600" font-size="34" fill="url(#gold)">Coaching<tspan font-size="11" dy="-14">™</tspan></text>' : ""}</svg>`;
+      const bgRing = `<svg class="bgr" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="url(#gold)" stroke-linecap="round">${ring(5)}</g></svg>`;
+      const mark = () => logo("") + "<b>Coaching<sup>™</sup></b>";
+      $("#hl").innerHTML = mark();
+      $("#fl").innerHTML = mark();
+      const art = (label) => {
+        const t = String(label).toLowerCase();
+        const G =
+          '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6420"/><stop offset=".4" stop-color="#e8c76a"/><stop offset=".7" stop-color="#b8862f"/><stop offset="1" stop-color="#f0d680"/></linearGradient><radialGradient id="r" cx=".5" cy=".62" r=".6"><stop offset="0" stop-color="#f0d680"/><stop offset=".45" stop-color="#b8862f"/><stop offset="1" stop-color="#17120b"/></radialGradient></defs>';
+        let b = "";
+        if (t.includes("student") || t.includes("abroad")) {
+          b =
+            '<rect width="1000" height="1000" fill="#f4ecdb"/><circle cx="500" cy="540" r="340" fill="#fdfaf3" stroke="url(#g)" stroke-width="4"/><g fill="none" stroke="url(#g)" stroke-width="5" stroke-linecap="round"><path d="M200 640Q500 140 800 640"/><path d="M260 700Q500 300 740 700" opacity=".7"/><path d="M160 520Q500 780 840 520" opacity=".5"/></g><g fill="#0f4c5c"><circle cx="200" cy="640" r="26"/><circle cx="800" cy="640" r="26"/><circle cx="500" cy="318" r="20"/></g><g fill="#c27a5a"><circle cx="260" cy="700" r="14"/><circle cx="740" cy="700" r="14"/></g>';
+        } else if (t.includes("team") || t.includes("corporate")) {
+          let n = "";
+          for (let i = 0; i < 6; i++) {
+            const x = 500 + 300 * Math.cos((i * Math.PI) / 3),
+              y = 500 + 300 * Math.sin((i * Math.PI) / 3);
+            n += `<line x1="500" y1="500" x2="${x}" y2="${y}" stroke="url(#g)" stroke-width="3" opacity=".6"/><circle cx="${x}" cy="${y}" r="46" fill="#17120b" stroke="url(#g)" stroke-width="6"/>`;
+          }
+          b =
+            '<rect width="1000" height="1000" fill="#17120b"/><circle cx="500" cy="500" r="300" fill="none" stroke="url(#g)" stroke-width="3" opacity=".5"/>' +
+            n +
+            '<circle cx="500" cy="500" r="90" fill="url(#g)"/>';
+        } else {
+          // sunrise: soft sky, one sun, thin arcs, fades into the dark footer colour (no hard edges)
+          b =
+            '<defs>' +
+            '<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17120b"/><stop offset=".4" stop-color="#4a3410"/><stop offset=".78" stop-color="#c8963a"/><stop offset="1" stop-color="#f0d680"/></linearGradient>' +
+            '<radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3c8" stop-opacity=".85"/><stop offset="1" stop-color="#fff3c8" stop-opacity="0"/></radialGradient>' +
+            '<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17120b" stop-opacity="0"/><stop offset="1" stop-color="#17120b"/></linearGradient>' +
+            '</defs>' +
+            '<rect width="1000" height="1000" fill="url(#sky)"/>' +
+            '<circle cx="500" cy="720" r="420" fill="url(#glow)"/>' +
+            '<g fill="none" stroke="#fdfaf3" stroke-width="3"><circle cx="500" cy="720" r="230" opacity=".5"/><circle cx="500" cy="720" r="330" opacity=".3"/><circle cx="500" cy="720" r="430" opacity=".18"/></g>' +
+            '<circle cx="500" cy="720" r="130" fill="#fdfaf3"/>' +
+            '<rect y="640" width="1000" height="360" fill="url(#fade)"/>';
+        }
+        return (
+          "data:image/svg+xml," +
+          encodeURIComponent(
+            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice">' +
+              G +
+              b +
+              "</svg>",
+          )
+        );
+      };
+      const photoFor = art;
+      const ph = (c, l) =>
+        `<div class="ph ${c}" role="img" aria-label="${l}"><img src="${photoFor(l)}" alt="${l}" loading="lazy"><small>${l}</small></div>`;
+      const cta = (h, p) =>
+        `<section class="cta">${bgRing}<div class="w rv"><p class="ey">Next step</p><h2>${h}</h2><p>${p}</p><div class="row"><a class="btn pri" href="#book">Book a Session</a><a class="btn ghost" href="#contact">Send an Enquiry</a></div></div></section>`;
+      const inner = (ey, h, lead, kind, rows, note, lab, cl) =>
+        `<section class="w ih"><div><p class="ey">${ey}</p><h1>${h}</h1><p class="lead">${lead}</p><div class="row"><a class="btn pri" href="#${(cl || [0, "book"])[1]}">${(cl || ["Book a Session"])[0]}</a><a class="btn ghost" href="#contact" style="color:var(--gold-dark)">Send an Enquiry</a></div></div>${ph(kind, lab || "Strengths-based coaching")}</section><section class="w sec rws" style="padding-top:60px">${rows.map((r) => `<div class="rw rv"><h3>${r[0]}</h3><div>${r[1]}</div></div>`).join("")}${note ? `<div class="dash rv" style="margin-top:34px"><span class="tag">Placeholder</span><br>${note}</div>` : ""}</section>${cta("Let’s talk about what fits.", "A short conversation is the easiest way to explore whether this is right for you or your organisation.")}`;
+      const words = ["Authenticity", "Clarity", "Growth", "Belonging", "Ingenuity"];
+      const mqI = words.map((w) => `<span>${w}</span><span><i>✦</i></span>`).join("");
+      const li = (a) => '<ul class="list">' + a.map((x) => "<li>" + x + "</li>").join("") + "</ul>";
+      const FAQ = [
+        [
+          "What is strengths-based coaching?",
+          "Strengths-based coaching helps people recognize their natural talents, understand their values, and apply their capabilities intentionally. It focuses on building from existing strengths while developing strategies for challenges and growth.",
+        ],
+        [
+          "What is the ARC of Thriving™?",
+          "The ARC of Thriving™ is BCH Coaching’s developmental framework built around Awareness, Resilience, Connection, and Thriving. It helps people understand themselves, respond to challenges, build meaningful relationships, and pursue purposeful growth.",
+        ],
+        [
+          "Who can work with BCH Coaching™?",
+          "BCH Coaching™ serves individuals, students, professionals, teams, and institutions interested in strengths-based development and navigating transitions.",
+        ],
+        [
+          "What is Thriving Abroad™?",
+          "Thriving Abroad™ is a learning and coaching offering for international students and globally mobile professionals. It focuses on the personal, emotional, cultural, and relational dimensions of moving into a new environment.",
+        ],
+        [
+          "What is StrengthSync™?",
+          "StrengthSync™ is a strengths-based team alignment experience that helps people understand individual talent patterns, build shared language, and collaborate more intentionally.",
+        ],
+        [
+          "Can universities partner with BCH Coaching™?",
+          "Universities and educational institutions can enquire about student-development programs, international transition support, Thriving Abroad™ delivery, and customized learning experiences.",
+        ],
+        [
+          "Can businesses work with BCH Coaching™?",
+          "Businesses and organizations can enquire about StrengthSync™, team development, strengths-based coaching, leadership development, and support for employees navigating professional or global transitions.",
+        ],
+        [
+          "Are sessions available online?",
+          "Please contact BCH Coaching™ to confirm current session formats, availability, and delivery options.",
+        ],
+        [
+          "How do I get started?",
+          "Use the booking page to schedule a conversation or submit an enquiry describing your goals and requirements.",
+        ],
+      ];
+      const arcRows = [
+        ["Awareness", "Understand your strengths, values, identity, priorities, and personal resources."],
+        ["Resilience", "Develop adaptive strategies to navigate uncertainty, change, and challenges."],
+        ["Connection", "Build meaningful relationships, supportive networks, and a sense of belonging."],
+        [
+          "Thriving",
+          "Integrate awareness, resilience, and connection into a purposeful, sustainable approach to growth.",
+        ],
+      ];
+      const home =
+        () => `<section class="hero">${bgRing}<div class="w hg"><div><p class="ey">Strengths-based coaching</p><h1>Discover Your Strengths. <em>Navigate Change.</em> Create Your Next Chapter.</h1><p class="lead">Your next chapter does not have to begin with having all the answers. It can begin with understanding what you already bring. BCH Coaching™ helps individuals, teams, and educational institutions turn strengths into purposeful action through strengths-based coaching, team development, and culturally attuned learning experiences.</p><div class="row"><a class="btn pri" href="#book">Book a Coaching Conversation</a><a class="btn ghost" href="#arc">Explore Our Approach</a></div></div>${ph("tall", "Strengths-based coaching")}</div></section>
+<div class="mq" aria-hidden="true"><div>${mqI}${mqI}</div></div>
+<section class="w sec"><div class="ab" style="grid-template-columns:1.1fr .9fr"><div class="rv"><h2>Growth Starts With <em>Strengths,</em> Not Deficits</h2><p>Meaningful development begins when we recognize what is already working and learn how to use it more intentionally. BCH Coaching™ works with individuals and organizations to understand existing capabilities, explore opportunities for growth, and turn reflection into practical action.</p><p style="margin-top:-8px">Our approach does not ignore challenges. It helps people approach them with greater self-awareness, adaptive strategies, and a clearer sense of direction. Development should recognize the whole person, not simply a problem, role, or immediate outcome.</p></div><div class="rv">${ph("sq", "Coaching conversation")}</div></div></section>
+<section class="w" style="padding-bottom:90px"><div class="rv"><h2>Coaching and Development for <em>Real-World Transitions</em></h2></div><div class="rv" style="margin-top:46px"><a class="path" href="#services"><span class="n">01</span><div><small>Understand your strengths. Clarify your direction.</small><h3>Strengths-Based Coaching</h3></div><p>Personalized coaching for professional decisions, leadership responsibilities, life transitions, and personal development.</p><span class="ar">→</span></a><a class="path" href="#team"><span class="n">02</span><div><small>Bring strengths together</small><h3>StrengthSync™</h3></div><p>A strengths-based team alignment experience to build shared language, collaboration, and collective goals.</p><span class="ar">→</span></a><a class="path" href="#abroad"><span class="n">03</span><div><small>Navigate global transitions</small><h3>Thriving Abroad™</h3></div><p>Support for international students and globally mobile professionals building belonging in unfamiliar environments.</p><span class="ar">→</span></a></div></section>
+<section class="sand sec"><div class="w"><div class="rv"><p class="ey">Our framework</p><h2>The ARC of Thriving™ — A Framework for <em>Meaningful Development</em></h2><p class="lead">Thriving is more than getting through a difficult transition. The ARC is not a one-time checklist; people may revisit its elements as circumstances, goals, and environments change.</p></div><div class="rws">${arcRows.map((r) => `<div class="rw rv"><h3>${r[0]}</h3><div>${r[1]}</div></div>`).join("")}</div><div class="row rv" style="margin-top:34px"><a class="btn pri" href="#arc">Discover the ARC of Thriving™</a></div></div></section>
+<section class="w sec"><div class="rv"><p class="ey">Who we support</p><h2>Development That Starts With <em>the Person</em></h2><p class="lead">Every person brings a different combination of experiences, strengths, motivations, and goals. Every institution operates within its own culture and constraints. BCH Coaching™ begins by understanding that context.</p></div><div class="wg rv"><div><h3>Individuals and Professionals</h3><p>People exploring career direction, leadership, professional development, personal transitions, and new opportunities.</p></div><div><h3>International and Graduate Students</h3><p>Learners preparing for university, navigating unfamiliar environments, and building confidence and connections.</p></div><div><h3>Universities and Educational Institutions</h3><p>Student development, international student support, first-year experiences, and strengths-based learning.</p></div><div><h3>Corporate and Nonprofit Teams</h3><p>Teams strengthening collaboration and developing a more intentional approach to leadership and growth.</p></div></div><div class="row rv" style="margin-top:36px"><a class="btn pri" href="#contact">Find the Right Path for You</a></div></section>
+${cta("Start a Conversation With BCH Coaching™", "You may be navigating a personal transition, exploring a more purposeful approach to leadership, or looking for a development partner for your institution. The first step is a conversation about what you need and what you hope to make possible.")}`;
+      const pages = {
+        home,
+        about: () =>
+          inner(
+            "About BCH Coaching™",
+            "A More Human Approach to <em>Growth, Leadership,</em> and Change",
+            "BCH Coaching™ exists to help people recognize their potential, navigate change with greater intention, and build from the strengths they already possess. We partner with individuals, teams, and institutions through experiences that combine reflection with purposeful action.",
+            "tall",
+            [
+              [
+                "Why BCH Coaching™ Exists",
+                "A student may be entering university for the first time. A professional may be moving into a new role or country. A leader may be facing a complex decision. A team may be learning to collaborate across different perspectives.<br><br>These transitions are not only logistical. They can influence identity, confidence, relationships, and a person’s sense of belonging.",
+              ],
+              [
+                "BCH Coaching™ and BCH Advisory LLP",
+                "BCH Coaching™ is the coaching and developmental services division of BCH Advisory LLP, delivering ARC of Thriving™, Strength-Based Coaching, StrengthSync™, and Thriving Abroad™ to global audiences.<br><br>BCH Coaching™ operates under BCH Advisory LLP.",
+              ],
+              [
+                "Meet Brian Hooks",
+                "<strong>Founder &amp; Principal Coach.</strong> Brian’s experience in higher education and the nonprofit sector has shaped his interest in student development, leadership, training, and helping people recognize their potential. His philosophy centres on partnership: rather than prescribing a path, he works with individuals to examine their strengths, explore their priorities, and translate insight into meaningful action.<br><br>" +
+                  li([
+                    "Master of Science in Counseling",
+                    "Master of Nonprofit Leadership",
+                    "International Coaching Federation Associate Certified Coach (ICF ACC)",
+                    "Gallup Global Strengths Coach certification",
+                  ]),
+              ],
+              [
+                "What Guides Our Work",
+                li([
+                  "<strong>Authenticity:</strong> we respect each person’s lived experience, identity, values, and strengths.",
+                  "<strong>Clarity:</strong> we turn reflection and complexity into useful insight and next steps.",
+                  "<strong>Growth:</strong> development is an ongoing process of learning, reflection, and application.",
+                  "<strong>Belonging:</strong> relationships and supportive environments matter to growth.",
+                  "<strong>Ingenuity:</strong> we combine creativity and strategy to support meaningful transformation.",
+                ]),
+              ],
+              [
+                "Our Approach in Practice",
+                'BCH Coaching™ connects strengths-based coaching with the ARC of Thriving™, StrengthSync™, and Thriving Abroad™. Each engagement begins with understanding the person or organization’s context and identifying a suitable way forward. <a href="#services" style="text-decoration:underline">Explore Our Services →</a>',
+              ],
+            ],
+            "",
+            "Strengths-based development",
+            ["Work With Brian", "book"],
+          ),
+        arc: () =>
+          inner(
+            "A developmental framework",
+            "The ARC of Thriving™ — From Self-Understanding to <em>Meaningful Growth</em>",
+            "Thriving is not the absence of uncertainty. It is the ability to understand who you are, respond to challenges with agency, and build connections that help you grow. The ARC supports reflection and action for people navigating personal, educational, cultural, and professional transitions.",
+            "tall",
+            [
+              [
+                "Awareness — Understand What You Bring",
+                "What are my strengths? What matters to me? What assumptions shape my decisions? What resources can I draw on? Awareness is not simply knowing your strengths; it is understanding how they show up in different situations and how to apply them intentionally.",
+              ],
+              [
+                "Resilience — Build Capacity for Challenge",
+                "Resilience is not simply pushing through difficulty. It involves learning how to respond, adapt, seek support, and make decisions without losing sight of what matters, through reflective practice, coping strategies, self-advocacy, and conflict navigation.",
+              ],
+              [
+                "Connection — Build Belonging Intentionally",
+                "Belonging is not always immediate, and people need not wait passively for it. Connection involves identifying supportive relationships, learning to participate in new environments, and moving from feeling like an outsider toward being an active participant.",
+              ],
+              [
+                "Thriving — Integrate Growth Into Everyday Life",
+                "Thriving brings awareness, resilience, and connection together. It does not mean being positive all the time or having every part of life figured out. It means being able to revisit what matters, adapt when circumstances change, and move forward with purpose.",
+              ],
+              [
+                "The ARC Is a Dynamic Journey",
+                "The ARC is developmentally sequenced, but not strictly linear. A new challenge may call for renewed awareness; a difficult interaction may require new resilience strategies; a change of environment may create the need for new connections.",
+              ],
+              [
+                "Where the ARC Can Be Applied",
+                li([
+                  "International and graduate students",
+                  "Professionals navigating career or cultural transitions",
+                  "Leaders developing self-awareness and adaptive capacity",
+                  "Teams seeking stronger communication and connection",
+                  "Institutions supporting student development and belonging",
+                ]) +
+                  '<br><br><a href="#services" style="text-decoration:underline">Explore Strengths-Based Coaching →</a> &nbsp; <a href="#abroad" style="text-decoration:underline">Discover Thriving Abroad™ →</a>',
+              ],
+            ],
+            "",
+            "Awareness, resilience, connection",
+            ["Explore Strengths-Based Coaching", "services"],
+          ),
+        services: () =>
+          inner(
+            "Strengths-Based Coaching",
+            "Strengths-Based Coaching for Your <em>Next Stage of Growth</em>",
+            "You do not need to become someone else to move forward. You need a clearer understanding of who you are, what you bring, and how to use your strengths in the situations that matter. Our approach starts with your context: what is working, where you feel stuck, and what you want to change.",
+            "tall",
+            [
+              [
+                "Career and Professional Direction",
+                "Examine your interests, strengths, values, and priorities to make more intentional professional decisions.",
+              ],
+              [
+                "Leadership and Self-Leadership",
+                "Understand how you influence others, approach challenges, and make decisions, and identify where a different strategy may be useful.",
+              ],
+              [
+                "Transitions and Change",
+                "Navigate new responsibilities, changing environments, or unfamiliar expectations with greater self-awareness and a practical plan.",
+              ],
+              [
+                "Identity and Personal Development",
+                "Reflect on the experiences and values that shape you, and explore how you want to show up in the next chapter of your life.",
+              ],
+              [
+                "How the Coaching Process Works",
+                "The process is collaborative and tailored to the person.<br><br>1. <strong>Understand Your Context:</strong> clarify what brings you to coaching.<br>2. <strong>Identify Strengths and Patterns:</strong> examine capabilities, values, and recurring approaches.<br>3. <strong>Explore Possibilities:</strong> consider options, assumptions, and alternative ways forward.<br>4. <strong>Develop an Action Plan:</strong> identify next steps and ways to review progress.<br><br>Session formats, fees, and availability are confirmed during the enquiry process.",
+              ],
+              [
+                "Is Strengths-Based Coaching Right for You?",
+                "Coaching may be useful if you want to reflect more deliberately, explore possibilities, clarify priorities, or create a structured approach to a transition. Coaching is not a promise of a particular result and is not a substitute for clinical mental-health care.",
+              ],
+            ],
+            "",
+            "Coaching conversation",
+            ["Book a Coaching Conversation", "book"],
+          ),
+        team: () =>
+          inner(
+            "Team development",
+            "StrengthSync™ — Turn Individual Strengths Into <em>Shared Momentum</em>",
+            "A team is more than a collection of capable people. StrengthSync™ is BCH Coaching’s strengths-based team alignment experience. It helps teams develop a shared language for individual talent patterns and explore how different strengths can contribute to collective work. The goal is not to make everyone work the same way, but to build understanding that helps people work together more intentionally.",
+            "wd",
+            [
+              [
+                "What StrengthSync™ Can Help Teams Explore",
+                li([
+                  "How individual strengths show up in day-to-day work",
+                  "How different approaches can complement one another",
+                  "How team members communicate and interpret expectations",
+                  "How individual contributions connect to team priorities",
+                  "How teams can reflect on friction and collaboration challenges",
+                  "What practical changes may improve the way the team works",
+                ]),
+              ],
+              [
+                "Designed Around Your Team’s Context",
+                'StrengthSync™ can be explored by corporate teams, leadership groups, project teams, and organizations interested in strengths-based development. Format, duration, assessment tools, and delivery model are agreed with BCH Coaching™ based on your team’s goals and requirements. <a href="#partner" style="text-decoration:underline">Institutional Partnerships →</a>',
+              ],
+              [
+                "From Awareness to Intentional Collaboration",
+                "When team members can describe their strengths and understand different working approaches, they have a useful starting point for better conversations about expectations, contribution, and shared objectives. StrengthSync™ creates a structured opportunity for those conversations and helps teams consider how to put the learning into practice.",
+              ],
+            ],
+            "",
+            "Team collaboration",
+            ["Discuss a StrengthSync™ Workshop", "contact"],
+          ),
+        abroad: () =>
+          inner(
+            "International transition support",
+            "Thrive in Every <em>New Place</em> You Call Home",
+            "Moving abroad can open new possibilities while introducing unfamiliar expectations, relationships, and ways of living. Thriving Abroad™ is BCH Coaching’s strengths-powered approach to the human side of global transitions. It complements practical preparation by focusing on self-understanding, adaptive strategies, and building meaningful connections in a new environment.",
+            "sq",
+            [
+              [
+                "More Than Preparing to Arrive",
+                "Logistics matter, but they are only part of the transition. Thriving Abroad™ invites learners to consider:<br><br>" +
+                  li([
+                    "How might I respond when familiar routines change?",
+                    "Which strengths can help me navigate unfamiliar situations?",
+                    "How can I seek support while developing independence?",
+                    "How do I approach cultural differences with curiosity?",
+                    "What does belonging mean to me, and how can I build it?",
+                    "How can I remain connected to my values while adapting?",
+                  ]),
+              ],
+              [
+                "Awareness · Resilience · Connection · Thriving",
+                li([
+                  "<strong>Awareness:</strong> recognize personal strengths, values, expectations, and resources.",
+                  "<strong>Resilience:</strong> explore ways to respond to uncertainty, change, and new demands.",
+                  "<strong>Connection:</strong> develop support systems and participate in a new community.",
+                  "<strong>Thriving:</strong> bring learning together into a personal plan for continued growth.",
+                ]),
+              ],
+              [
+                "The Student ARC Journey",
+                "A self-paced learning experience for international students and global learners, following the ARC of Thriving™. It is intended to complement, not replace, university support, academic advising, or professional services.",
+              ],
+              [
+                "The Global Professional ARC Journey",
+                "Designed for employees relocating abroad and professionals working across cultural environments. Themes include workplace expectations, communication, adaptability, identity, relationships, and purposeful participation in a new professional setting.",
+              ],
+              [
+                "For Universities, Education Providers, and Employers",
+                'Thriving Abroad™ can be explored as a partner-led offering for universities, study-abroad programs, international education providers, and employers supporting global mobility. We welcome discussions about learning objectives, delivery options, and your audience. <a href="#partner" style="text-decoration:underline">Institutional Partnerships →</a>',
+              ],
+            ],
+            "",
+            "International student transition",
+            ["Enquire About Thriving Abroad™", "contact"],
+          ),
+        partner: () =>
+          inner(
+            "Institutional Partnerships",
+            "Partner With BCH Coaching™ to Support <em>Meaningful Development</em>",
+            "People develop within systems: classrooms, campuses, workplaces, communities, and organizations. Supporting growth means understanding both the individual and the environment. BCH Coaching™ works with institutions and organizations to explore strengths-based development experiences aligned with their goals and audiences.",
+            "wd",
+            [
+              [
+                "University and College Partnerships",
+                "Explore applications of the ARC of Thriving™ and Thriving Abroad™ within:<br><br>" +
+                  li([
+                    "Student-development initiatives",
+                    "First-year experiences",
+                    "International student support",
+                    "Study-abroad preparation",
+                    "Student leadership development",
+                    "Workshops focused on resilience and belonging",
+                  ]),
+              ],
+              [
+                "Corporate and Leadership Development",
+                "Explore StrengthSync™ and strengths-based coaching for:<br><br>" +
+                  li([
+                    "Team alignment and collaboration",
+                    "Leadership development",
+                    "Global mobility and relocation support",
+                    "Cross-cultural communication",
+                    "Professional transitions",
+                    "Team reflection and development",
+                  ]),
+              ],
+              [
+                "Nonprofit and Mission-Driven Organizations",
+                "Consider development experiences that help teams reflect on strengths, clarify contributions, and connect individual growth with organizational purpose.",
+              ],
+              [
+                "A Collaborative Partnership Process",
+                li([
+                  "<strong>Discover:</strong> discuss your audience, priorities, context, and intended outcomes.",
+                  "<strong>Design:</strong> explore a suitable format, learning objectives, and delivery approach.",
+                  "<strong>Deliver:</strong> confirm scope, schedule, responsibilities, and implementation details.",
+                  "<strong>Reflect:</strong> review agreed feedback and learning indicators to inform future work.",
+                ]) +
+                  "<br><br>Partnerships, licensing, and delivery arrangements are subject to discussion and mutual agreement.",
+              ],
+            ],
+            "",
+            "Corporate and university partners",
+            ["Start an Institutional Conversation", "book"],
+          ).replace(
+            '<section class="cta">',
+            '<section class="w sec" style="padding-top:20px"><h2 class="rv" style="margin-bottom:28px">Partnership <em>enquiry</em></h2><div id="pf"></div></section><section class="cta">',
+          ),
+        resources: () =>
+          inner(
+            "Resources & Insights",
+            "Ideas for Navigating Change and <em>Growing With Purpose</em>",
+            "Growth often begins with a question. How do I understand my strengths? What helps people feel they belong? How can teams work across different perspectives? BCH Coaching™ shares reflections and learning resources to help individuals, students, professionals, and organizations explore these questions.",
+            "wd",
+            [
+              [
+                "The ARC of Thriving™",
+                "Explore awareness, resilience, connection, and the continuing process of personal growth.",
+              ],
+              [
+                "Thriving Abroad™",
+                "Perspectives on international student transitions, cultural adjustment, global mobility, and belonging.",
+              ],
+              [
+                "Strengths at Work",
+                "How strengths can inform collaboration, leadership, and professional development.",
+              ],
+              [
+                "Leadership and Teams",
+                "Communication, team alignment, shared expectations, and purposeful contribution.",
+              ],
+              [
+                "Student Development",
+                "Identity, self-advocacy, belonging, and the human side of university transitions.",
+              ],
+              [
+                "Articles in preparation",
+                "1. What Is Strengths-Based Coaching? A Practical Guide to Personal Development<br>2. The ARC of Thriving™: Awareness, Resilience, Connection and Growth<br>3. Beyond Academic Readiness: Preparing for the Human Side of Studying Abroad<br>4. How to Build Belonging in a New Cultural Environment<br>5. How Strengths-Based Team Development Can Support Collaboration<br>6. Navigating a Career Transition With Greater Clarity",
+              ],
+            ],
+            "",
+            "Resource library",
+            ["Explore Our Services", "services"],
+          ),
+        book: () =>
+          `<section class="w ih" style="grid-template-columns:1fr"><div><p class="ey">Book a Session</p><h1>Begin With a <em>Conversation</em></h1><p class="lead">You do not need to have everything figured out before reaching out. A first conversation is a chance to explain what you are navigating, identify what you want to explore, and discuss whether BCH Coaching™ offers a suitable next step. Select an available time using the BCH Coaching booking calendar.</p></div></section><section class="w" style="padding-bottom:50px"><div class="tb" role="tablist" aria-label="Conversation type"><button role="tab" id="t-discovery" aria-selected="true">Individual coaching</button><button role="tab" id="t-partner" aria-selected="false">Institution / team</button></div><div id="calw"></div></section>${cta("Prefer to Enquire First?", "If you would like to discuss your needs before booking, send an enquiry using the contact form.")}`,
+        contact: () =>
+          `<section class="w ih" style="grid-template-columns:1fr"><div><p class="ey">Contact</p><h1>Tell Us What You Would Like <em>to Explore</em></h1><p class="lead">Every enquiry starts with a different context. You may be considering coaching for yourself, a development opportunity for a team, or a partnership for students or professionals. Share a little about your goals and BCH Coaching™ can direct your enquiry appropriately.</p></div></section><section class="w sec" style="padding-top:20px"><div id="cf"></div></section><section class="w sec fq" style="padding-top:0"><div class="rv"><h2 style="margin-bottom:30px">Frequently Asked <em>Questions</em></h2></div>${FAQ.map((q) => `<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join("")}</section>`,
+        privacy: () =>
+          `<section class="w ih" style="grid-template-columns:1fr"><div><p class="ey">Legal</p><h1>Privacy <em>Policy</em></h1><p class="lead">The privacy policy, consent wording, and cookie information will be finalized to reflect BCH Coaching™’s actual data practices before launch.</p></div></section>`,
+        terms: () =>
+          `<section class="w ih" style="grid-template-columns:1fr"><div><p class="ey">Legal</p><h1>Terms of <em>Use</em></h1><p class="lead">The terms of use will be finalized and confirmed by BCH Coaching™ before launch.</p></div></section>`,
+      };
+      const D = "Explore strengths-based coaching with BCH Coaching™.";
+      const T = {
+        home: [
+          "Strengths-Based Coaching & Leadership Development | BCH Coaching™",
+          "Explore strengths-based coaching, team development, and international transition support with BCH Coaching™. Build clarity, resilience, and meaningful growth.",
+        ],
+        about: [
+          "About BCH Coaching™ | A Division of BCH Advisory LLP",
+          "Discover BCH Coaching™, the coaching and developmental services division of BCH Advisory LLP, and its strengths-based approach to growth, leadership, and global transitions.",
+        ],
+        arc: [
+          "The ARC of Thriving™ | Awareness, Resilience & Connection",
+          "Explore the ARC of Thriving™ by BCH Coaching—a developmental framework connecting self-awareness, resilience, belonging, and purposeful growth.",
+        ],
+        services: [
+          "Strengths-Based Coaching for Personal & Professional Growth",
+          "Explore strengths-based coaching with BCH Coaching™. Clarify your values, apply your talents, navigate transitions, and create purposeful next steps.",
+        ],
+        team: [
+          "StrengthSync™ | Strengths-Based Team Development & Alignment",
+          "Help teams understand their strengths, improve collaboration, and align individual contributions with shared goals through StrengthSync™ by BCH Coaching.",
+        ],
+        abroad: [
+          "Thriving Abroad™ | International Student Transition Support",
+          "Prepare for the personal side of studying or working abroad with Thriving Abroad™—a strengths-powered approach to resilience, cultural transition, and belonging.",
+        ],
+        partner: [
+          "Student Development & Leadership Programs | BCH Coaching",
+          "Explore strengths-based student development, international transition support, and team development partnerships with BCH Coaching™.",
+        ],
+        resources: [
+          "Insights on Strengths, Resilience & Global Transitions | BCH Coaching",
+          "Explore practical insights from BCH Coaching™ on strengths-based development, leadership, international student transitions, resilience, and belonging.",
+        ],
+        book: [
+          "Book a Coaching Conversation | BCH Coaching™",
+          "Start a conversation with BCH Coaching™ about strengths-based coaching, Thriving Abroad™, or team development. Explore the right next step for your goals.",
+        ],
+        contact: [
+          "Contact BCH Coaching™ | Coaching & Partnership Enquiries",
+          "Contact BCH Coaching™ about individual coaching, StrengthSync™, Thriving Abroad™, or institutional partnerships. Share your goals and start a conversation.",
+        ],
+        privacy: ["Privacy Policy | BCH Coaching™", D],
+        terms: ["Terms of Use | BCH Coaching™", D],
+      };
+      const F = {
+        ind: [
+          ["name", "Full name", "text", 1],
+          ["email", "Email address", "email", 1],
+          ["org", "Organization (optional)", "text", 0],
+          [
+            "reason",
+            "Reason for contacting us",
+            "select",
+            1,
+            [
+              "Individual coaching",
+              "StrengthSync™",
+              "Thriving Abroad™",
+              "Institutional partnership",
+              "Other",
+            ],
+          ],
+          ["message", "Message", "textarea", 1],
+          ["consent", "I consent to be contacted by BCH Coaching™ about my enquiry.", "check", 1],
+        ],
+        par: [
+          ["name", "Full name", "text", 1],
+          ["email", "Work email", "email", 1],
+          ["org", "Organization", "text", 1],
+          ["title", "Job title", "text", 1],
+          [
+            "type",
+            "Organization type",
+            "select",
+            1,
+            ["University / higher education", "Corporate / HR", "Non-profit", "Other"],
+          ],
+          [
+            "prog",
+            "Program of interest",
+            "select",
+            1,
+            ["ARC of Thriving™", "Thriving Abroad™", "StrengthSync™ / team development", "Not sure yet"],
+          ],
+          ["aud", "Intended audience", "text", 1],
+          [
+            "fmt",
+            "Preferred delivery format",
+            "select",
+            1,
+            ["In person", "Virtual", "Hybrid", "Not sure yet"],
+          ],
+          [
+            "time",
+            "Approximate timeline",
+            "select",
+            1,
+            ["Within 1 month", "1–3 months", "3–6 months", "6+ months", "Just exploring"],
+          ],
+          ["message", "Message", "textarea", 1],
+          ["consent", "I agree to be contacted about this enquiry.", "check", 1],
+        ],
+      };
+      function form(box, key) {
+        const id = "f" + key;
+        $(box).innerHTML =
+          `<form class="fm" id="${id}" novalidate aria-label="${key === "ind" ? "Individual coaching enquiry" : "Partnership enquiry"}">${F[
+            key
+          ]
+            .map((f) => {
+              const i = id + f[0],
+                full = f[2] === "textarea" || f[2] === "check" ? " f1" : "";
+              const req = f[3] ? ' required aria-required="true"' : "";
+              const inp =
+                f[2] === "select"
+                  ? `<select id="${i}"${req}><option value="">Select…</option>${f[4].map((o) => `<option>${o}</option>`).join("")}</select>`
+                  : f[2] === "textarea"
+                    ? `<textarea id="${i}"${req}></textarea>`
+                    : f[2] === "check"
+                      ? ""
+                      : `<input id="${i}" type="${f[2]}"${req} autocomplete="${f[0] === "name" ? "name" : f[0] === "email" ? "email" : "off"}">`;
+              return f[2] === "check"
+                ? `<div class="f1"><label class="ck"><input type="checkbox" id="${i}"${req}><span>${f[1]}</span></label><div class="em" id="${i}e" aria-live="polite"></div></div>`
+                : `<div class="${full}"><label for="${i}">${f[1]}</label>${inp}<div class="em" id="${i}e" aria-live="polite"></div></div>`;
+            })
+            .join(
+              "",
+            )}<input class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" name="website"><div class="f1"><button class="btn pri" type="submit">Send Message</button><p class="note">Demonstration only: nothing is sent or stored yet. Before launch this connects to a verified email or CRM with spam protection.</p></div></form>`;
+        $("#" + id).onsubmit = (e) => {
+          e.preventDefault();
+          let bad = 0,
+            first = null;
+          F[key].forEach((f) => {
+            const el = $("#" + id + f[0]),
+              er = $("#" + id + f[0] + "e");
+            let m = "";
+            const v = f[2] === "check" ? el.checked : el.value.trim();
+            if (f[3] && !v) m = f[2] === "check" ? "Please confirm to continue." : "This field is required.";
+            else if (f[2] === "email" && v && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v))
+              m = "Please enter a valid email address.";
+            er.textContent = m;
+            el.classList.toggle("er", !!m);
+            el.setAttribute("aria-invalid", !!m);
+            if (m) {
+              bad++;
+              first = first || el;
+            }
+          });
+          if (bad) {
+            first.focus();
+            return;
+          }
+          if (e.target.website.value) return;
+          $(box).innerHTML =
+            `<div class="ok" role="status"><h3>Thank you, your message is in.</h3><p>This is a demonstration, so your details were not sent or stored. In the live site, you will see a confirmation like this and BCH Coaching will reply by your preferred method.</p><p class="note"><a href="#book">Book a discovery call instead</a></p></div>`;
+          $(box).querySelector(".ok").setAttribute("tabindex", "-1");
+          $(box).querySelector(".ok").focus();
+        };
+      }
+      function cal(k) {
+        const u = CONFIG.calendly[k];
+        $("#calw").innerHTML = u
+          ? `<iframe class="cal" title="${k === "partner" ? "Book a partnership conversation" : "Book a discovery call"} with BCH Coaching" src="${u}${u.includes("?") ? "&" : "?"}embed_domain=${location.hostname || "localhost"}&embed_type=Inline" loading="lazy"></iframe><p class="note">Calendar not loading? <a href="${u}" target="_blank" rel="noopener">Open the booking page in a new tab</a>.</p>`
+          : `<div class="calph"><h3>Calendar ready to connect</h3><p>Add Brian’s Calendly event URL to <code>CONFIG.calendly.${k}</code> at the top of the script and his live availability appears here. No sample appointment slots are shown.</p><p class="note">A fallback “open in new tab” link will appear automatically once connected.</p></div>`;
+      }
+      function tabs(ids, fn) {
+        ids.forEach(([id, k]) => {
+          const b = $("#" + id);
+          b.onclick = () => {
+            ids.forEach(([i]) => $("#" + i).setAttribute("aria-selected", i === id));
+            fn(k);
+          };
+        });
+      }
+      function bind(k) {
+        document
+          .querySelectorAll(".nl a")
+          .forEach((a) =>
+            a.getAttribute("href") === "#" + k
+              ? a.setAttribute("aria-current", "page")
+              : a.removeAttribute("aria-current"),
+          );
+        if (k === "book") {
+          cal("discovery");
+          tabs(
+            [
+              ["t-discovery", "discovery"],
+              ["t-partner", "partner"],
+            ],
+            cal,
+          );
+        }
+        if (k === "partner") form("#pf", "par");
+        if (k === "contact") form("#cf", "ind");
+        const io = new IntersectionObserver(
+          (es) =>
+            es.forEach((e) => {
+              if (e.isIntersecting) {
+                e.target.classList.add("in");
+                io.unobserve(e.target);
+              }
+            }),
+          { threshold: 0.1 },
+        );
+        document.querySelectorAll(".rv").forEach((e) => io.observe(e));
+      }
+      function go() {
+        const k = location.hash.slice(1);
+        const p = pages[k] ? k : "home";
+        app.innerHTML = pages[p]();
+        document.title = T[p][0];
+        document.querySelector("meta[name=description]").content = T[p][1];
+        scrollTo(0, 0);
+        bind(p);
+        if (k) app.focus({ preventScroll: true });
+      }
+
+      /* Opening screen: logo first, then the website */
+      (function () {
+        const s = document.createElement("div");
+        s.id = "splash";
+        s.setAttribute("role", "dialog");
+        s.setAttribute("aria-label", "BCH Coaching welcome");
+        s.innerHTML =
+          (CONFIG.logoSrc
+            ? `<div><img src="${CONFIG.logoSrc}" alt="BCH Coaching logo">`
+            : `<div>${logo("anim", 1)}`) +
+          `<p class="sp-t">Clarity in Your Strengths. Confidence in Your Path.</p><button class="sp-b" type="button">Enter site</button></div>`;
+        document.body.appendChild(s);
+        document.body.style.overflow = "hidden";
+        let d = 0;
+        const close = () => {
+          if (d) return;
+          d = 1;
+          s.classList.add("out");
+          document.body.style.overflow = "";
+          setTimeout(() => s.remove(), 1000);
+        };
+        s.onclick = close;
+        addEventListener("keydown", (e) => {
+          if (e.key === "Escape") close();
+        });
+        setTimeout(close, matchMedia("(prefers-reduced-motion:reduce)").matches ? 900 : 4600);
+      })();
+      addEventListener("hashchange", go);
+      go();
+    </script>
+  </body>
+</html>
